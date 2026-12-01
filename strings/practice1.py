@@ -60,9 +60,38 @@ def program7():
     v = "Banana"
     print (v.count("a"))
 
- 
+#program8: first non repeating charecter
+def program8():
+    n = "aabbgee"
+    for  i in n:
+        if n.count(i) == 1:
+            print(i)
+            break
+    else :
+        print(-1)
+
+#program9 : most repeated charecter
+def program9():
+    n = "programing"
+    max = 0
+    for i in n:
+        s = n.count(i)
+        if s > max :
+            max = s
+            r = i
+    print(r)
+
+#program10 :removing duplicate charecters
+def program10():
+    n = "common"
+    result = "" 
+    for  i in n:
+        if i not in result:
+            result +=i
+    print(result)
 
 
+program10()
 
     
 
